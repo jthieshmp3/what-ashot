@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <title>About Us — What'a Shot! The Founder & Brand Story</title>
+  <meta name="description" content="Meet Tashvnie, the founder of What'a Shot!, and learn about our journey to bring pure, cold pressed wellness shots to Malaysia. No shortcuts.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Satisfy&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-cream:#FAF5EE; --color-beige:#F0E8D8;
+      --color-espresso:#2C1A0E; --color-charcoal:#4A3728; --color-warm-gray:#8B7D6B;
+      --color-glow:#F5C842; --color-glow-light:#FBE89A;
+      --color-detox:#6DB33F; --color-detox-light:#A8D88A;
+      --color-retinol:#F28B30; --color-retinol-light:#F9C48A;
+      --color-botox:#9B2335; --color-botox-light:#D4707F;
+      --color-cta-primary:#9B2335; --color-cta-gold:#F5C842;
+      --color-whatsapp:#25D366; --color-whatsapp-dark:#1DA851;
+      --font-heading:'Playfair Display','Georgia',serif;
+      --font-body:'DM Sans','Segoe UI',sans-serif;
+      --font-accent:'Satisfy','Pacifico',cursive;
+      --fw-regular:400; --fw-medium:500; --fw-semibold:600; --fw-bold:700;
+      --fs-hero:clamp(2.4rem,6vw,4.5rem);
+      --fs-h1:clamp(2rem,4vw,3.2rem); --fs-h2:clamp(1.6rem,3vw,2.5rem);
+      --fs-h3:clamp(1.3rem,2.5vw,1.9rem); --fs-h4:clamp(1rem,2vw,1.35rem);
+      --fs-body:clamp(0.9rem,1.4vw,1.05rem); --fs-body-lg:clamp(1rem,1.8vw,1.2rem);
+      --fs-small:clamp(0.78rem,1.1vw,0.88rem); --fs-accent:clamp(1.2rem,2.5vw,1.8rem);
+      --lh-heading:1.2; --lh-body:1.7;
+      --space-1:0.25rem; --space-2:0.5rem; --space-3:0.75rem; --space-4:1rem;
+      --space-5:1.5rem; --space-6:2rem; --space-7:3rem; --space-8:4rem; --space-9:6rem;
+      --container-max:1100px; --container-narrow:760px; --container-padding:clamp(1rem,4vw,2rem);
+      --radius-sm:6px; --radius-md:12px; --radius-lg:20px; --radius-xl:32px; --radius-full:9999px;
+      --shadow-sm:0 2px 8px rgba(44,26,14,0.06); --shadow-md:0 4px 16px rgba(44,26,14,0.10);
+      --shadow-lg:0 8px 32px rgba(44,26,14,0.14);
+      --ease-out:cubic-bezier(0.33,1,0.68,1); --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+      --duration-fast:200ms; --duration-normal:350ms; --duration-slow:600ms;
+      --z-nav:600; --z-whatsapp:500;
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+    body{font-family:var(--font-body);font-size:var(--fs-body);line-height:var(--lh-body);color:var(--color-charcoal);background-color:var(--color-cream);overflow-x:hidden;}
+    img{max-width:100%;height:auto;display:block;}
+    a{color:inherit;text-decoration:none;transition:color var(--duration-fast) var(--ease-out);}
+    button{font-family:inherit;cursor:pointer;border:none;background:none;}
+    h1,h2,h3,h4{font-family:var(--font-heading);font-weight:var(--fw-bold);line-height:var(--lh-heading);color:var(--color-espresso);}
+    h1{font-size:var(--fs-h1);}
+    h2{font-size:var(--fs-h2);margin-bottom:var(--space-5);}
+    p{margin-bottom:var(--space-4);}
+    ::selection{background-color:var(--color-glow);color:var(--color-espresso);}
+    .container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding);}
+    .container--narrow{max-width:var(--container-narrow);}
+    .text-center{text-align:center;}
+
+    /* ── NAVBAR ── */
+    .navbar{position:fixed;top:0;left:0;width:100%;z-index:var(--z-nav);padding:var(--space-4) 0;background-color:rgba(250,245,238,0.97);backdrop-filter:blur(12px);box-shadow:0 1px 12px rgba(44,26,14,0.08);transition:all var(--duration-normal) var(--ease-out);}
+    .navbar__inner{display:flex;align-items:center;justify-content:space-between;max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding);}
+    .navbar__logo{font-family:var(--font-accent);font-size:clamp(1.3rem,3vw,1.7rem);color:var(--color-espresso);}
+    .navbar__logo:hover{color:var(--color-cta-primary);}
+    .navbar__links{display:flex;align-items:center;gap:var(--space-5);}
+    .navbar__link{font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.08em;color:var(--color-espresso);padding:var(--space-2) var(--space-3);border-radius:var(--radius-full);transition:all var(--duration-fast) var(--ease-out);}
+    .navbar__link:hover{background:var(--color-beige);color:var(--color-cta-primary);}
+    .navbar__link.active{background:var(--color-beige);color:var(--color-cta-primary);}
+    .navbar__link--cta{background-color:var(--color-cta-primary)!important;color:var(--color-cream)!important;}
+    .navbar__link--cta:hover{background-color:#7A1C2A!important;transform:translateY(-1px);}
+    .navbar__toggle{display:none;flex-direction:column;gap:5px;width:28px;cursor:pointer;}
+    .navbar__toggle span{display:block;width:100%;height:2px;background-color:var(--color-espresso);border-radius:2px;transition:all var(--duration-normal) var(--ease-out);}
+    .navbar__toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    .navbar__toggle.active span:nth-child(2){opacity:0;}
+    .navbar__toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+    .navbar__mobile{display:none;position:fixed;top:0;left:0;width:100%;height:100vh;background-color:rgba(250,245,238,0.98);backdrop-filter:blur(20px);z-index:var(--z-nav);flex-direction:column;align-items:center;justify-content:center;gap:var(--space-6);}
+    .navbar__mobile.open{display:flex;}
+    .navbar__mobile .navbar__link{font-size:var(--fs-h3);text-transform:none;letter-spacing:0;background:transparent;color:var(--color-espresso);padding:var(--space-3) var(--space-6);}
+    .navbar__mobile .navbar__link--cta{background-color:var(--color-cta-primary)!important;color:var(--color-cream)!important;border-radius:var(--radius-full);}
+    @media(max-width:767px){.navbar__links{display:none;}.navbar__toggle{display:flex;}}
+
+    /* ── PAGE HERO ── */
+    .page-hero{padding:calc(var(--space-9) + 50px) 0 var(--space-8);text-align:center;background:linear-gradient(180deg,var(--color-beige) 0%,var(--color-cream) 100%);position:relative;overflow:hidden;}
+    .page-hero__eyebrow{font-family:var(--font-accent);font-size:var(--fs-accent);color:var(--color-cta-primary);margin-bottom:var(--space-4);display:block;}
+    .page-hero__title{font-family:var(--font-heading);font-size:var(--fs-hero);color:var(--color-espresso);margin-bottom:var(--space-5);line-height:1.15;}
+    .page-hero__sub{font-size:var(--fs-body-lg);color:var(--color-charcoal);max-width:580px;margin:0 auto;line-height:1.7;}
+    .section-divider{width:60px;height:3px;background:linear-gradient(90deg,var(--color-glow),var(--color-detox),var(--color-retinol),var(--color-botox));border-radius:var(--radius-full);margin:0 auto var(--space-5);}
+
+    /* ── SECTION HEADER ── */
+    .section-header {
+      text-align: center;
+      margin-bottom: var(--space-8);
+    }
+    .section-header__eyebrow {
+      font-family: var(--font-accent);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      color: var(--color-cta-primary);
+      margin-bottom: var(--space-2);
+      display: block;
+      text-transform: none;
+      letter-spacing: normal;
+      text-shadow: 0 1px 2px rgba(44,26,14,0.05);
+    }
+    .section-header__title {
+      font-size: var(--fs-h2);
+      margin-bottom: var(--space-4);
+      color: var(--color-espresso);
+    }
+
+    /* ── WHY WE STARTED ── */
+    .why-we-started {
+      padding: var(--space-8) 0;
+      background-color: var(--color-cream);
+      text-align: center;
+    }
+    .question-box {
+      background: #fff;
+      border-radius: var(--radius-xl);
+      padding: var(--space-7) var(--space-6);
+      box-shadow: var(--shadow-md);
+      max-width: var(--container-narrow);
+      margin: var(--space-6) auto 0;
+      border: 1px solid rgba(44,26,14,0.06);
+    }
+    .question-box__lead {
+      font-size: var(--fs-body-lg);
+      font-weight: var(--fw-semibold);
+      color: var(--color-warm-gray);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: var(--space-3);
+    }
+    .question-box__quote {
+      font-family: var(--font-heading);
+      font-size: var(--fs-h2);
+      color: var(--color-cta-primary);
+      line-height: 1.4;
+      font-style: italic;
+      margin-bottom: var(--space-4);
+    }
+    .question-box__text {
+      font-size: var(--fs-body-lg);
+      color: var(--color-charcoal);
+      line-height: 1.8;
+      max-width: 55ch;
+      margin: 0 auto;
+    }
+
+    /* ── TIMELINE ── */
+    .timeline {
+      padding: var(--space-9) 0;
+      position: relative;
+      background-color: var(--color-cream);
+    }
+    .timeline__line {
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: linear-gradient(180deg, var(--color-glow), var(--color-detox), var(--color-retinol), var(--color-botox));
+      transform: translateX(-50%);
+      opacity: 0.3;
+    }
+    .timeline__item {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-8);
+      align-items: center;
+      margin-bottom: var(--space-9);
+      position: relative;
+    }
+    .timeline__item:last-child {
+      margin-bottom: 0;
+    }
+    .timeline__item:nth-child(even) {
+      direction: rtl;
+    }
+    .timeline__item:nth-child(even) > * {
+      direction: ltr;
+    }
+    .timeline__img-wrap {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      aspect-ratio: 4/5;
+      max-height: 480px;
+    }
+    .timeline__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform var(--duration-slow) var(--ease-out);
+    }
+    .timeline__img-wrap:hover .timeline__img {
+      transform: scale(1.04);
+    }
+    .timeline__content {
+      padding: var(--space-5);
+    }
+    .timeline__step {
+      font-family: var(--font-accent);
+      font-size: var(--fs-accent);
+      color: var(--color-cta-primary);
+      margin-bottom: var(--space-2);
+      display: block;
+    }
+    .timeline__title {
+      font-family: var(--font-heading);
+      font-size: var(--fs-h3);
+      color: var(--color-espresso);
+      margin-bottom: var(--space-4);
+    }
+    .timeline__text {
+      font-size: var(--fs-body-lg);
+      color: var(--color-charcoal);
+      line-height: 1.8;
+      max-width: 48ch;
+    }
+    .timeline__dot {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 24px;
+      height: 24px;
+      border-radius: var(--radius-full);
+      background-color: var(--color-cream);
+      border: 4px solid var(--color-cta-primary);
+      transform: translate(-50%, -50%);
+      z-index: 2;
+    }
+    .timeline__item:nth-child(1) .timeline__dot { border-color: var(--color-glow); }
+    .timeline__item:nth-child(2) .timeline__dot { border-color: var(--color-detox); }
+    .timeline__item:nth-child(3) .timeline__dot { border-color: var(--color-retinol); }
+    .timeline__item:nth-child(4) .timeline__dot { border-color: var(--color-botox); }
+
+    @media(max-width:767px) {
+      .timeline__line {
+        left: 20px;
+        transform: none;
+      }
+      .timeline__item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 45px;
+        gap: var(--space-4);
+        margin-bottom: var(--space-8);
+      }
+      .timeline__item:nth-child(even) {
+        direction: ltr;
+      }
+      .timeline__dot {
+        left: 20px;
+        top: 18px;
+        transform: translate(-50%, -50%);
+      }
+      .timeline__content {
+        order: 1;
+        padding: 0;
+      }
+      .timeline__img-wrap {
+        order: 2;
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+        aspect-ratio: 4/3;
+      }
+    }
+
+    /* ── CTA SECTION ── */
+    .cta-section{background-color:var(--color-espresso);padding:var(--space-9) 0;text-align:center;}
+    .cta-section__title{font-family:var(--font-heading);font-size:var(--fs-h2);color:var(--color-cream);margin-bottom:var(--space-5);}
+    .cta-section__sub{font-size:var(--fs-body-lg);color:var(--color-beige);margin-bottom:var(--space-7);opacity:0.85;max-width:540px;margin-left:auto;margin-right:auto;}
+    .cta-section__actions{display:flex;justify-content:center;gap:var(--space-4);flex-wrap:wrap;}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-family:var(--font-body);font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.06em;padding:var(--space-4) var(--space-6);border-radius:var(--radius-full);cursor:pointer;border:2px solid transparent;transition:all var(--duration-normal) var(--ease-spring);text-decoration:none;white-space:nowrap;}
+    .btn--primary{background-color:var(--color-cta-primary);color:var(--color-cream);border-color:var(--color-cta-primary);}
+    .btn--primary:hover{background-color:#7A1C2A;border-color:#7A1C2A;color:var(--color-cream);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+    .btn--gold{background-color:var(--color-cta-gold);color:var(--color-espresso);border-color:var(--color-cta-gold);}
+    .btn--gold:hover{background-color:#D4A832;color:var(--color-espresso);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+    .btn--outline-light{background-color:transparent;color:var(--color-cream);border-color:rgba(255,255,255,0.4);}
+    .btn--outline-light:hover{background-color:rgba(255,255,255,0.1);color:var(--color-cream);transform:translateY(-2px);}
+    .btn--lg{font-size:var(--fs-body);padding:var(--space-5) var(--space-8);}
+
+    /* ── FOOTER ── */
+    .footer{background-color:var(--color-espresso);color:var(--color-beige);padding:var(--space-9) 0 var(--space-6);}
+    .footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--space-7);margin-bottom:var(--space-7);}
+    .footer__logo{font-family:var(--font-accent);font-size:1.8rem;color:var(--color-cream);margin-bottom:var(--space-3);display:block;}
+    .footer__tagline{font-size:var(--fs-small);color:var(--color-warm-gray);line-height:1.6;margin-bottom:var(--space-4);}
+    .footer__heading{font-family:var(--font-body);font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.1em;color:var(--color-cream);margin-bottom:var(--space-4);}
+    .footer__link{display:block;font-size:var(--fs-small);color:var(--color-warm-gray);margin-bottom:var(--space-3);transition:color var(--duration-fast) var(--ease-out),transform var(--duration-fast) var(--ease-out);text-decoration:none;}
+    .footer__link:hover{color:var(--color-glow);transform:translateX(4px);}
+    .footer__social{display:flex;gap:var(--space-3);margin-top:var(--space-4);}
+    .footer__social-link{width:40px;height:40px;border-radius:var(--radius-full);background-color:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--color-cream);transition:background-color var(--duration-fast) var(--ease-out),transform var(--duration-fast) var(--ease-spring);text-decoration:none;}
+    .footer__social-link:hover{background-color:var(--color-cta-primary);transform:translateY(-3px);}
+    .footer__bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:var(--space-5);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--space-4);}
+    .footer__bottom-text{font-size:0.8rem;color:var(--color-warm-gray);}
+    @media(max-width:767px){
+      .footer__grid{grid-template-columns:1fr 1fr;gap:var(--space-6);}
+      .footer__brand{grid-column:1/-1;}
+      .footer__bottom{flex-direction:column;text-align:center;}
+    }
+
+    /* ── WHATSAPP FLOAT ── */
+    .whatsapp-float{position:fixed;bottom:22px;right:22px;z-index:var(--z-whatsapp);width:54px;height:54px;border-radius:var(--radius-full);background-color:var(--color-whatsapp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 16px rgba(37,211,102,0.4);opacity:0.55;transition:opacity var(--duration-normal) var(--ease-out),transform var(--duration-fast) var(--ease-spring);}
+    .whatsapp-float:hover{opacity:1;transform:scale(1.1);color:#fff;}
+    @media(max-width:767px){.whatsapp-float{width:46px;height:46px;bottom:16px;right:16px;font-size:1.3rem;opacity:0.5;}}
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+    .reveal{opacity:0;transform:translateY(28px);}
+    .reveal-left{opacity:0;transform:translateX(-32px);}
+    .reveal-right{opacity:0;transform:translateX(32px);}
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">what'a shot!</a>
+      <div class="navbar__links">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="our-shots.html" class="navbar__link">Our Shots</a>
+        <a href="about.html" class="navbar__link active">About Us</a>
+        <a href="trial.html" class="navbar__link navbar__link--cta">Order Now</a>
+      </div>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile" id="mobile-nav">
+      <a href="index.html" class="navbar__link">Home</a>
+      <a href="our-shots.html" class="navbar__link">Our Shots</a>
+      <a href="about.html" class="navbar__link">About Us</a>
+      <a href="trial.html" class="navbar__link navbar__link--cta">Order Now</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ PAGE HERO ═══════════════ -->
+  <section class="page-hero">
+    <div class="container container--narrow">
+      <span class="page-hero__eyebrow">our story</span>
+      <div class="section-divider"></div>
+      <h1 class="page-hero__title">The Heart Behind<br>What'a Shot!</h1>
+      <p class="page-hero__sub">Pure plant wellness crafted with love, dedication, and zero shortcuts. Learn why we started and meet our founder.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════ WHY WE STARTED ═══════════════ -->
+  <section class="why-we-started">
+    <div class="container">
+      <div class="question-box reveal">
+        <div class="question-box__lead">why we started</div>
+        <h2 class="story-block__title" style="margin-bottom:var(--space-4);">A Passion for Nature & Wellness</h2>
+        <div class="question-box__quote">It started with a simple question:</div>
+        <p class="question-box__quote" style="font-size:var(--fs-h3);color:var(--color-charcoal);font-family:var(--font-body);font-weight:var(--fw-medium);font-style:normal;margin-bottom:var(--space-5);">
+          "Why is it so hard to find real, natural wellness products?"
+        </p>
+        <p class="question-box__text">
+          We were tired of supplements with long ingredient lists we could not pronounce. Tired of promises without results. So we went back to basics: whole fruits, cold pressed fresh, no preservatives, and no added sugar.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOUNDER & BRAND TIMELINE ═══════════════ -->
+  <section class="timeline">
+    <div class="timeline__line"></div>
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__eyebrow">Our Timeline</span>
+        <div class="section-divider"></div>
+        <h2 class="section-header__title reveal">About the Founder & The Brand</h2>
+      </div>
+
+      <div class="timeline__items">
+        <!-- STEP 1: FOUNDER -->
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__img-wrap reveal-left">
+            <img src="founder_tashvnie.jpg" alt="Tashvnie, founder of What'a Shot!" class="timeline__img" loading="lazy">
+          </div>
+          <div class="timeline__content reveal-right">
+            <h3 class="timeline__title">The Founder: Tashvnie</h3>
+            <p class="timeline__text">
+              Tashvnie, the founder of What'a Shot!, wanted to share genuine wellness. It started in her kitchen, packing every fresh box with love and dedication.
+            </p>
+          </div>
+        </div>
+
+        <!-- STEP 2: FORMULA -->
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__img-wrap reveal-right">
+            <img src="glow_shot_hand.png" alt="Pure wellness recipe" class="timeline__img" loading="lazy">
+          </div>
+          <div class="timeline__content reveal-left">
+            <h3 class="timeline__title">The First Formula</h3>
+            <p class="timeline__text">
+              Perfecting our signature recipes. Real ingredients, vibrant natural colors, and 100% plant active power.
+            </p>
+          </div>
+        </div>
+
+        <!-- STEP 3: BRANDING -->
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__img-wrap reveal-left">
+            <img src="shots_pink_box.jpg" alt="Lining up our premium range" class="timeline__img" loading="lazy">
+          </div>
+          <div class="timeline__content reveal-right">
+            <h3 class="timeline__title">Crafting the Brand</h3>
+            <p class="timeline__text">
+              Lining up our premium range of cold pressed shots. From Glow to Natural Botox, ready to elevate daily routines across Malaysia.
+            </p>
+          </div>
+        </div>
+
+        <!-- STEP 4: EXPANSION -->
+        <div class="timeline__item">
+          <div class="timeline__dot"></div>
+          <div class="timeline__img-wrap reveal-right">
+            <img src="detox_pouches.jpg" alt="Convenient detox pouches" class="timeline__img" loading="lazy">
+          </div>
+          <div class="timeline__content reveal-left">
+            <h3 class="timeline__title">Fresh & Convenient</h3>
+            <p class="timeline__text">
+              Expanding our packaging to suit active lifestyles. Convenient, nutrient rich pouches to keep you refreshed and detoxed on the go.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA SECTION ═══════════════ -->
+  <section class="cta-section">
+    <div class="container container--narrow text-center">
+      <h2 class="cta-section__title reveal">Experience Genuinely Cold Pressed Wellness</h2>
+      <p class="cta-section__sub reveal">All flavours, RM49. 7 shots. Your daily dose of health, straight to your door.</p>
+      <div class="cta-section__actions">
+        <a href="trial.html" class="btn btn--gold btn--lg reveal">Join the Trial — RM49</a>
+        <a href="our-shots.html" class="btn btn--outline-light reveal">See Our Shots</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">what'a shot!</span>
+          <p class="footer__tagline">Fresh cold pressed wellness shots delivered straight to your doorstep in Malaysia. Real ingredients. Real results.</p>
+          <div class="footer__social">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">📸</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="footer__social-link" aria-label="TikTok">🎵</a>
+            <a href="https://wa.me/601121836240" target="_blank" rel="noopener" class="footer__social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Navigate</p>
+          <a href="index.html" class="footer__link">Home</a>
+          <a href="our-shots.html" class="footer__link">Our Shots</a>
+          <a href="trial.html" class="footer__link">Trial Pack</a>
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="index.html#faq" class="footer__link">FAQ</a>
+        </div>
+        <div>
+          <p class="footer__heading">Order Now</p>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Glow%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Glow Shot</a>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Detox%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Detox It Shot</a>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Retinol%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Retinol Shot</a>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Natural%20Botox%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Natural Botox Shot</a>
+          <a href="trial.html" class="footer__link">Trial Pack · RM49</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__bottom-text">© 2025 What'a Shot! · SSM Registered · 🇲🇾 Malaysia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ WHATSAPP FLOAT ═══════════════ -->
+  <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20What%27a%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">💬</a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Navbar scroll toggle
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // Mobile nav toggle
+    const toggle = document.getElementById('nav-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    toggle.addEventListener('click', () => {
+      toggle.classList.toggle('active');
+      mobileNav.classList.toggle('open');
+      document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+    });
+    mobileNav.querySelectorAll('.navbar__link').forEach(l => {
+      l.addEventListener('click', () => {
+        toggle.classList.remove('active');
+        mobileNav.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // GSAP Reveal animations
+    gsap.utils.toArray('.reveal').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, y: 28 },
+        { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        }
+      );
+    });
+    gsap.utils.toArray('.reveal-left').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, x: -32 },
+        { opacity: 1, x: 0, duration: 0.85, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        }
+      );
+    });
+    gsap.utils.toArray('.reveal-right').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, x: 32 },
+        { opacity: 1, x: 0, duration: 0.85, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        }
+      );
+    });
+  </script>
+</body>
+</html>

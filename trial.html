@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <title>Trial Pack — What'a Shot! 7 Shots for RM49</title>
+  <meta name="description" content="Try What'a Shot! Trial Pack — 7 cold-pressed wellness shots, all 4 flavours, RM49. One shot per day. Wellness journey starts here.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Satisfy&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-cream:#FAF5EE; --color-beige:#F0E8D8;
+      --color-espresso:#2C1A0E; --color-charcoal:#4A3728; --color-warm-gray:#8B7D6B;
+      --color-glow:#F5C842; --color-glow-light:#FBE89A;
+      --color-detox:#6DB33F; --color-detox-light:#A8D88A;
+      --color-retinol:#F28B30; --color-retinol-light:#F9C48A;
+      --color-botox:#9B2335; --color-botox-light:#D4707F;
+      --color-cta-primary:#9B2335; --color-cta-gold:#F5C842;
+      --color-whatsapp:#25D366; --color-whatsapp-dark:#1DA851;
+      --font-heading:'Playfair Display','Georgia',serif;
+      --font-body:'DM Sans','Segoe UI',sans-serif;
+      --font-accent:'Satisfy','Pacifico',cursive;
+      --fw-regular:400; --fw-medium:500; --fw-semibold:600; --fw-bold:700;
+      --fs-hero:clamp(2.6rem,6vw,5rem);
+      --fs-h1:clamp(2rem,4vw,3.2rem); --fs-h2:clamp(1.6rem,3vw,2.5rem);
+      --fs-h3:clamp(1.3rem,2.5vw,1.9rem); --fs-h4:clamp(1rem,2vw,1.35rem);
+      --fs-body:clamp(0.9rem,1.4vw,1.05rem); --fs-body-lg:clamp(1rem,1.8vw,1.2rem);
+      --fs-small:clamp(0.78rem,1.1vw,0.88rem); --fs-accent:clamp(1.2rem,2.5vw,1.8rem);
+      --lh-heading:1.2; --lh-body:1.7;
+      --space-1:0.25rem; --space-2:0.5rem; --space-3:0.75rem; --space-4:1rem;
+      --space-5:1.5rem; --space-6:2rem; --space-7:3rem; --space-8:4rem; --space-9:6rem;
+      --container-max:1100px; --container-padding:clamp(1rem,4vw,2rem);
+      --radius-sm:6px; --radius-md:12px; --radius-lg:20px; --radius-xl:32px; --radius-full:9999px;
+      --shadow-sm:0 2px 8px rgba(44,26,14,0.06); --shadow-md:0 4px 16px rgba(44,26,14,0.10);
+      --shadow-lg:0 8px 32px rgba(44,26,14,0.14); --shadow-xl:0 16px 48px rgba(44,26,14,0.2);
+      --ease-out:cubic-bezier(0.33,1,0.68,1); --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+      --ease-in-out:cubic-bezier(0.65,0,0.35,1);
+      --duration-fast:200ms; --duration-normal:350ms; --duration-slow:600ms;
+      --z-nav:600; --z-whatsapp:500;
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+    body{font-family:var(--font-body);font-size:var(--fs-body);line-height:var(--lh-body);color:var(--color-charcoal);background-color:var(--color-espresso);overflow-x:hidden;}
+    img{max-width:100%;height:auto;display:block;}
+    ul,ol{list-style:none;}
+    button{font-family:inherit;cursor:pointer;border:none;background:none;}
+    h1,h2,h3,h4{font-family:var(--font-heading);font-weight:var(--fw-bold);line-height:var(--lh-heading);color:var(--color-cream);}
+    p{margin-bottom:var(--space-4);}
+    a{color:inherit;text-decoration:none;transition:color var(--duration-fast) var(--ease-out);}
+    ::selection{background-color:var(--color-glow);color:var(--color-espresso);}
+    .container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding);}
+
+    /* ── NAVBAR ── */
+    .navbar{position:fixed;top:0;left:0;width:100%;z-index:var(--z-nav);padding:var(--space-4) 0;transition:all var(--duration-normal) var(--ease-out);}
+    .navbar.scrolled{background-color:rgba(44,26,14,0.95);backdrop-filter:blur(12px);padding:var(--space-3) 0;box-shadow:0 2px 12px rgba(0,0,0,0.3);}
+    .navbar__inner{display:flex;align-items:center;justify-content:space-between;max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding);}
+    .navbar__logo{font-family:var(--font-accent);font-size:clamp(1.3rem,3vw,1.7rem);color:var(--color-cream);text-shadow:0 1px 6px rgba(0,0,0,0.4);}
+    .navbar__logo:hover{color:var(--color-cta-gold);}
+    .navbar__links{display:flex;align-items:center;gap:var(--space-5);}
+    .navbar__link{font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.08em;color:var(--color-cream);opacity:0.85;padding:var(--space-2) var(--space-3);border-radius:var(--radius-full);transition:all var(--duration-fast) var(--ease-out);}
+    .navbar__link:hover{opacity:1;background:rgba(255,255,255,0.12);}
+    .navbar__link--cta{background-color:var(--color-cta-gold)!important;color:var(--color-espresso)!important;opacity:1!important;}
+    .navbar__link--cta:hover{background-color:#D4A832!important;transform:translateY(-1px);}
+    .navbar__toggle{display:none;flex-direction:column;gap:5px;width:28px;cursor:pointer;}
+    .navbar__toggle span{display:block;width:100%;height:2px;background-color:var(--color-cream);border-radius:2px;transition:all var(--duration-normal) var(--ease-out);}
+    .navbar__toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    .navbar__toggle.active span:nth-child(2){opacity:0;}
+    .navbar__toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+    .navbar__mobile{display:none;position:fixed;top:0;left:0;width:100%;height:100vh;background-color:rgba(44,26,14,0.98);backdrop-filter:blur(20px);z-index:var(--z-nav);flex-direction:column;align-items:center;justify-content:center;gap:var(--space-6);}
+    .navbar__mobile.open{display:flex;}
+    .navbar__mobile .navbar__link{font-size:var(--fs-h3);text-transform:none;letter-spacing:0;background:transparent;opacity:1;padding:var(--space-3);}
+    .navbar__mobile .navbar__link--cta{background-color:var(--color-cta-gold)!important;color:var(--color-espresso)!important;border-radius:var(--radius-full);padding:var(--space-3) var(--space-7);}
+    @media(max-width:767px){.navbar__links{display:none;}.navbar__toggle{display:flex;}}
+
+    /* ── HERO ── */
+    .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+    .hero__bg{position:absolute;top:0;left:0;width:100%;height:120%;object-fit:cover;z-index:1;will-change:transform;opacity:0.55;}
+    .hero__overlay{position:absolute;top:0;left:0;width:100%;height:100%;z-index:2;background:radial-gradient(ellipse at center top,rgba(44,26,14,0.3) 0%,rgba(44,26,14,0.75) 70%);}
+    .hero__content{position:relative;z-index:3;text-align:center;max-width:720px;padding:var(--space-8) var(--space-5);display:flex;flex-direction:column;align-items:center;}
+    .hero__eyebrow{font-family:var(--font-accent);font-size:var(--fs-accent);color:var(--color-glow);margin-bottom:var(--space-4);display:block;animation:fadeInDown 0.8s var(--ease-out) both;}
+    .hero__title{font-family:var(--font-heading);font-size:var(--fs-hero);color:var(--color-cream);line-height:1.1;margin-bottom:var(--space-7);animation:fadeInUp 1s 0.2s var(--ease-out) both;}
+    .hero__lines{margin-bottom:var(--space-7);animation:fadeInUp 1s 0.4s var(--ease-out) both;}
+    .hero__line{display:block;font-size:var(--fs-body-lg);color:var(--color-beige);margin-bottom:var(--space-3);opacity:0.92;line-height:1.6;}
+    .hero__flavours{display:flex;justify-content:center;gap:var(--space-4);margin-bottom:var(--space-7);animation:fadeInUp 1s 0.6s var(--ease-out) both;}
+    .hero__flavour{display:flex;flex-direction:column;align-items:center;gap:var(--space-2);}
+    .hero__flavour-dot{width:40px;height:40px;border-radius:var(--radius-full);box-shadow:0 4px 16px rgba(0,0,0,0.3);border:2px solid rgba(255,255,255,0.3);}
+    .hero__flavour-name{font-size:0.7rem;font-weight:var(--fw-semibold);color:var(--color-cream);text-transform:uppercase;letter-spacing:0.06em;opacity:0.75;}
+    .hero__price-tag{background:rgba(245,200,66,0.15);border:1.5px solid var(--color-glow);border-radius:var(--radius-xl);padding:var(--space-4) var(--space-7);margin-bottom:var(--space-7);animation:fadeInUp 1s 0.5s var(--ease-out) both;}
+    .hero__price{font-family:var(--font-heading);font-size:clamp(2rem,5vw,3.5rem);color:var(--color-glow);line-height:1;}
+    .hero__price-sub{font-size:var(--fs-small);color:var(--color-beige);opacity:0.75;margin-top:var(--space-1);}
+    .hero__cta{animation:fadeInUp 1s 0.7s var(--ease-out) both;}
+
+    /* ── BUTTONS ── */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-family:var(--font-body);font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.06em;padding:var(--space-4) var(--space-6);border-radius:var(--radius-full);cursor:pointer;border:2px solid transparent;transition:all var(--duration-normal) var(--ease-spring);text-decoration:none;white-space:nowrap;}
+    .btn--gold{background-color:var(--color-cta-gold);color:var(--color-espresso);border-color:var(--color-cta-gold);}
+    .btn--gold:hover{background-color:#D4A832;border-color:#D4A832;color:var(--color-espresso);transform:translateY(-3px);box-shadow:0 12px 32px rgba(245,200,66,0.4);}
+    .btn--whatsapp{background-color:var(--color-whatsapp);color:#fff;border-color:var(--color-whatsapp);}
+    .btn--whatsapp:hover{background-color:var(--color-whatsapp-dark);border-color:var(--color-whatsapp-dark);color:#fff;transform:translateY(-3px);box-shadow:0 12px 32px rgba(37,211,102,0.4);}
+    .btn--outline-light{background-color:transparent;color:var(--color-cream);border-color:rgba(255,255,255,0.5);}
+    .btn--outline-light:hover{background-color:rgba(255,255,255,0.1);border-color:var(--color-cream);color:var(--color-cream);transform:translateY(-2px);}
+    .btn--lg{font-size:var(--fs-body-lg);padding:var(--space-5) var(--space-9);}
+    @media(max-width:767px){.btn--lg{font-size:var(--fs-body);padding:var(--space-4) var(--space-7);}}
+
+    /* ── WHAT'S INCLUDED ── */
+    .included{background-color:var(--color-cream);padding:var(--space-9) 0;}
+    .included .container{max-width:900px;}
+    .included__title{font-family:var(--font-heading);font-size:var(--fs-h2);color:var(--color-espresso);text-align:center;margin-bottom:var(--space-8);}
+    .included__grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-5);}
+    .included__card{background:var(--color-beige);border-radius:var(--radius-lg);padding:var(--space-6);display:flex;align-items:flex-start;gap:var(--space-4);transition:transform var(--duration-normal) var(--ease-spring),box-shadow var(--duration-normal);}
+    .included__card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
+    .included__card-icon{font-size:2rem;flex-shrink:0;}
+    .included__card-title{font-family:var(--font-heading);font-size:var(--fs-h4);color:var(--color-espresso);margin-bottom:var(--space-2);}
+    .included__card-text{font-size:var(--fs-body);color:var(--color-charcoal);margin-bottom:0;line-height:1.6;}
+    @media(max-width:599px){.included__grid{grid-template-columns:1fr;}}
+
+    /* ── HOW TO ORDER ── */
+    .how-order{background-color:var(--color-beige);padding:var(--space-9) 0;}
+    .how-order__title{font-family:var(--font-heading);font-size:var(--fs-h2);color:var(--color-espresso);text-align:center;margin-bottom:var(--space-8);}
+    .order-steps{display:flex;flex-direction:column;gap:0;max-width:600px;margin:0 auto;}
+    .order-step{display:flex;align-items:flex-start;gap:var(--space-5);padding:var(--space-5) 0;border-bottom:1px solid rgba(44,26,14,0.08);}
+    .order-step:last-child{border-bottom:none;}
+    .order-step__num{width:48px;height:48px;min-width:48px;border-radius:var(--radius-full);background-color:var(--color-espresso);color:var(--color-cream);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:var(--fw-bold);}
+    .order-step__text h3{font-family:var(--font-heading);font-size:var(--fs-h4);color:var(--color-espresso);margin-bottom:var(--space-2);}
+    .order-step__text p{font-size:var(--fs-body);color:var(--color-charcoal);margin-bottom:0;}
+
+    /* ── BOTTOM CTA ── */
+    .bottom-cta{position:relative;min-height:420px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+    .bottom-cta__bg{position:absolute;top:0;left:0;width:100%;height:120%;object-fit:cover;z-index:1;opacity:0.5;will-change:transform;}
+    .bottom-cta__overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(44,26,14,0.8);z-index:2;}
+    .bottom-cta__content{position:relative;z-index:3;text-align:center;padding:var(--space-8) var(--space-6);}
+    .bottom-cta__title{font-family:var(--font-heading);font-size:var(--fs-h2);color:var(--color-cream);margin-bottom:var(--space-4);}
+    .bottom-cta__sub{font-size:var(--fs-body-lg);color:var(--color-beige);margin-bottom:var(--space-7);opacity:0.9;}
+    .bottom-cta__actions{display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;}
+
+    /* ── FOOTER ── */
+    .footer{background-color:var(--color-espresso);color:var(--color-beige);padding:var(--space-7) 0 var(--space-5);border-top:1px solid rgba(255,255,255,0.08);}
+    .footer__inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--space-5);}
+    .footer__logo{font-family:var(--font-accent);font-size:1.5rem;color:var(--color-cream);}
+    .footer__links{display:flex;gap:var(--space-5);flex-wrap:wrap;}
+    .footer__link{font-size:var(--fs-small);color:var(--color-warm-gray);transition:color var(--duration-fast) var(--ease-out);}
+    .footer__link:hover{color:var(--color-glow);}
+    .footer__copy{font-size:0.78rem;color:var(--color-warm-gray);opacity:0.6;}
+    @media(max-width:599px){.footer__inner{flex-direction:column;text-align:center;}.footer__links{justify-content:center;}}
+
+    /* ── WHATSAPP FLOAT ── */
+    .whatsapp-float{position:fixed;bottom:22px;right:22px;z-index:var(--z-whatsapp);width:54px;height:54px;border-radius:var(--radius-full);background-color:var(--color-whatsapp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 16px rgba(37,211,102,0.4);opacity:0.55;transition:opacity var(--duration-normal) var(--ease-out),transform var(--duration-fast) var(--ease-spring);}
+    .whatsapp-float:hover{opacity:1;transform:scale(1.1);color:#fff;}
+    @media(max-width:767px){.whatsapp-float{width:46px;height:46px;bottom:16px;right:16px;font-size:1.3rem;opacity:0.5;}}
+
+    /* ── ANIMATIONS ── */
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+    @keyframes fadeInDown{from{opacity:0;transform:translateY(-20px);}to{opacity:1;transform:translateY(0);}}
+    @keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+    .reveal{opacity:0;transform:translateY(28px);}
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">what'a shot!</a>
+      <div class="navbar__links">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="our-shots.html" class="navbar__link">Our Shots</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+        <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Trial%20Pack!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="navbar__link navbar__link--cta">Order Now</a>
+      </div>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile" id="mobile-nav">
+      <a href="index.html" class="navbar__link">Home</a>
+      <a href="our-shots.html" class="navbar__link">Our Shots</a>
+      <a href="about.html" class="navbar__link">About Us</a>
+      <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Trial%20Pack!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="navbar__link navbar__link--cta">Order Now</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="top">
+    <img src="trial_pack.png" alt="What'a Shot Trial Pack — all 4 wellness shots" class="hero__bg" id="hero-bg" loading="eager">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <span class="hero__eyebrow">Try Before You Commit</span>
+      <h1 class="hero__title">The 7-Day<br>Wellness Journey</h1>
+      <div class="hero__price-tag">
+        <div class="hero__price">RM 49</div>
+        <div class="hero__price-sub">7 shots · All 4 flavours · Free delivery*</div>
+      </div>
+      <div class="hero__lines">
+        <span class="hero__line">7 shots, RM49, all flavours included.</span>
+        <span class="hero__line">One shot per day.</span>
+        <span class="hero__line">Wellness journey starts here.</span>
+      </div>
+      <div class="hero__flavours">
+        <div class="hero__flavour">
+          <div class="hero__flavour-dot" style="background-color:var(--color-glow);"></div>
+          <span class="hero__flavour-name">Glow</span>
+        </div>
+        <div class="hero__flavour">
+          <div class="hero__flavour-dot" style="background-color:var(--color-detox);"></div>
+          <span class="hero__flavour-name">Detox</span>
+        </div>
+        <div class="hero__flavour">
+          <div class="hero__flavour-dot" style="background-color:var(--color-retinol);"></div>
+          <span class="hero__flavour-name">Retinol</span>
+        </div>
+        <div class="hero__flavour">
+          <div class="hero__flavour-dot" style="background-color:var(--color-botox);"></div>
+          <span class="hero__flavour-name">Botox</span>
+        </div>
+      </div>
+      <div class="hero__cta">
+        <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Trial%20Pack%20from%20What%27a%20Shot!%20%F0%9F%8D%8A%20RM49%20for%207%20shots!" target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg">💬 Order Now via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ WHAT'S INCLUDED ═══════════════ -->
+  <section class="included" id="included">
+    <div class="container">
+      <h2 class="included__title reveal">What's in Your Trial Pack?</h2>
+      <div class="included__grid">
+        <div class="included__card reveal">
+          <div class="included__card-icon">🌿</div>
+          <div>
+            <div class="included__card-title">7 Cold-Pressed Shots</div>
+            <p class="included__card-text">One for every day of the week. Each shot is 50ml of pure, undiluted plant power. No water added.</p>
+          </div>
+        </div>
+        <div class="included__card reveal">
+          <div class="included__card-icon">🎨</div>
+          <div>
+            <div class="included__card-title">All 4 Flavours</div>
+            <p class="included__card-text">Glow, Detox It, Retinol, and Natural Botox — the complete wellness ritual in one pack.</p>
+          </div>
+        </div>
+        <div class="included__card reveal">
+          <div class="included__card-icon">📋</div>
+          <div>
+            <div class="included__card-title">Colour Order Guide</div>
+            <p class="included__card-text">We include a simple guide on how to drink them in the right order for maximum benefits.</p>
+          </div>
+        </div>
+        <div class="included__card reveal">
+          <div class="included__card-icon">💌</div>
+          <div>
+            <div class="included__card-title">Personal Touch</div>
+            <p class="included__card-text">Every pack is prepared with care. We're a small local brand — every order is personal to us.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ HOW TO ORDER ═══════════════ -->
+  <section class="how-order">
+    <div class="container">
+      <h2 class="how-order__title reveal">How to Order</h2>
+      <div class="order-steps">
+        <div class="order-step reveal">
+          <div class="order-step__num">1</div>
+          <div class="order-step__text">
+            <h3>Click "Order Now via WhatsApp"</h3>
+            <p>You'll be redirected straight to our WhatsApp chat with a pre-filled message.</p>
+          </div>
+        </div>
+        <div class="order-step reveal">
+          <div class="order-step__num">2</div>
+          <div class="order-step__text">
+            <h3>Confirm Your Details</h3>
+            <p>Share your delivery address and preferred delivery date. We'll confirm availability.</p>
+          </div>
+        </div>
+        <div class="order-step reveal">
+          <div class="order-step__num">3</div>
+          <div class="order-step__text">
+            <h3>Make Payment</h3>
+            <p>We accept DuitNow / bank transfer. Payment details shared via WhatsApp.</p>
+          </div>
+        </div>
+        <div class="order-step reveal">
+          <div class="order-step__num">4</div>
+          <div class="order-step__text">
+            <h3>Receive & Glow Up</h3>
+            <p>Your fresh cold-pressed shots arrive at your door. Start your wellness journey!</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:var(--space-8);">
+        <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Trial%20Pack%20from%20What%27a%20Shot!%20%F0%9F%8D%8A%20RM49%20for%207%20shots!" target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg reveal">💬 Order Now via WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ BOTTOM CTA ═══════════════ -->
+  <section class="bottom-cta">
+    <img src="lifestyle_wellness.png" alt="Wellness lifestyle" class="bottom-cta__bg" id="bottom-bg" loading="lazy">
+    <div class="bottom-cta__overlay"></div>
+    <div class="bottom-cta__content">
+      <h2 class="bottom-cta__title">Ready to Start Your<br>Wellness Journey?</h2>
+      <p class="bottom-cta__sub">RM49. 7 shots. All flavours. Your move.</p>
+      <div class="bottom-cta__actions">
+        <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Trial%20Pack%20from%20What%27a%20Shot!%20%F0%9F%8D%8A%20RM49%20for%207%20shots!" target="_blank" rel="noopener" class="btn btn--whatsapp btn--lg">💬 Order Now via WhatsApp</a>
+        <a href="our-shots.html" class="btn btn--outline-light">See All Shots</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="index.html" class="footer__logo">what'a shot!</a>
+        <div class="footer__links">
+          <a href="index.html" class="footer__link">Home</a>
+          <a href="our-shots.html" class="footer__link">Our Shots</a>
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="index.html#faq" class="footer__link">FAQ</a>
+        </div>
+        <p class="footer__copy">© 2025 What'a Shot! · SSM Registered · 🇲🇾 Malaysia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ WHATSAPP FLOAT ═══════════════ -->
+  <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Trial%20Pack!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Order via WhatsApp">💬</a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    }, { passive: true });
+
+    // Mobile nav
+    const toggle = document.getElementById('nav-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    toggle.addEventListener('click', () => {
+      toggle.classList.toggle('active');
+      mobileNav.classList.toggle('open');
+      document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+    });
+    mobileNav.querySelectorAll('.navbar__link').forEach(l => {
+      l.addEventListener('click', () => {
+        toggle.classList.remove('active');
+        mobileNav.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Hero parallax
+    gsap.to('#hero-bg', {
+      yPercent: 22,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
+    });
+
+    // Bottom CTA parallax
+    gsap.to('#bottom-bg', {
+      yPercent: 18,
+      ease: 'none',
+      scrollTrigger: { trigger: '.bottom-cta', start: 'top bottom', end: 'bottom top', scrub: true }
+    });
+
+    // Reveal
+    gsap.utils.toArray('.reveal').forEach((el, i) => {
+      gsap.fromTo(el,
+        { opacity: 0, y: 30 },
+        { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        }
+      );
+    });
+  </script>
+</body>
+</html>

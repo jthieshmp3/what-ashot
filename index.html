@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <title>What'a Shot! — Health is Wealth. Wellness Shot is the Best.</title>
+  <meta name="description" content="Cold-pressed wellness shots made with 100% natural ingredients. Glow up from the inside out. SSM registered in Malaysia. Try our Trial Pack — 7 shots for RM49.">
+  <meta property="og:title" content="What'a Shot! — Cold-Pressed Wellness Shots">
+  <meta property="og:description" content="Natural ingredients. Real results. 4 premium cold-pressed shots for your daily wellness routine.">
+  <meta property="og:image" content="hero_flatlay.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FAF5EE">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Satisfy&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --color-cream: #FAF5EE;
+      --color-beige: #F0E8D8;
+      --color-espresso: #2C1A0E;
+      --color-charcoal: #4A3728;
+      --color-warm-gray: #8B7D6B;
+      --color-glow: #F5C842;
+      --color-glow-light: #FBE89A;
+      --color-glow-glow: rgba(245,200,66,0.35);
+      --color-detox: #6DB33F;
+      --color-detox-light: #A8D88A;
+      --color-detox-glow: rgba(109,179,63,0.35);
+      --color-retinol: #F28B30;
+      --color-retinol-light: #F9C48A;
+      --color-retinol-glow: rgba(242,139,48,0.35);
+      --color-botox: #9B2335;
+      --color-botox-light: #D4707F;
+      --color-botox-glow: rgba(155,35,53,0.35);
+      --color-cta-primary: #9B2335;
+      --color-cta-gold: #F5C842;
+      --color-whatsapp: #25D366;
+      --color-whatsapp-dark: #1DA851;
+      --overlay-dark: rgba(44,26,14,0.55);
+      --font-heading: 'Playfair Display','Georgia',serif;
+      --font-body: 'DM Sans','Segoe UI',sans-serif;
+      --font-accent: 'Satisfy','Pacifico',cursive;
+      --fw-regular: 400; --fw-medium: 500; --fw-semibold: 600; --fw-bold: 700;
+      --fs-hero: clamp(2.4rem,6vw,4.5rem);
+      --fs-hero-sub: clamp(1.1rem,2.5vw,1.8rem);
+      --fs-h1: clamp(2rem,4vw,3.2rem);
+      --fs-h2: clamp(1.6rem,3.5vw,2.6rem);
+      --fs-h3: clamp(1.3rem,2.5vw,1.9rem);
+      --fs-h4: clamp(1rem,2vw,1.4rem);
+      --fs-body: clamp(0.9rem,1.4vw,1.05rem);
+      --fs-body-lg: clamp(1rem,1.8vw,1.2rem);
+      --fs-small: clamp(0.78rem,1.1vw,0.88rem);
+      --fs-accent: clamp(1.1rem,2.5vw,1.7rem);
+      --lh-heading: 1.2; --lh-body: 1.7;
+      --space-1:0.25rem; --space-2:0.5rem; --space-3:0.75rem; --space-4:1rem;
+      --space-5:1.5rem; --space-6:2rem; --space-7:3rem; --space-8:4rem; --space-9:6rem;
+      --container-max:1200px; --container-narrow:900px;
+      --container-padding: clamp(1rem,4vw,2rem);
+      --radius-sm:6px; --radius-md:12px; --radius-lg:20px; --radius-xl:32px; --radius-full:9999px;
+      --shadow-sm:0 2px 8px rgba(44,26,14,0.06);
+      --shadow-md:0 4px 16px rgba(44,26,14,0.10);
+      --shadow-lg:0 8px 32px rgba(44,26,14,0.14);
+      --shadow-xl:0 16px 48px rgba(44,26,14,0.18);
+      --shadow-lift:0 12px 40px rgba(44,26,14,0.16);
+      --ease-out:cubic-bezier(0.33,1,0.68,1);
+      --ease-spring:cubic-bezier(0.34,1.56,0.64,1);
+      --ease-in-out:cubic-bezier(0.65,0,0.35,1);
+      --duration-fast:200ms; --duration-normal:350ms; --duration-slow:600ms;
+      --z-nav:600; --z-whatsapp:500;
+    }
+
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;overflow-x:hidden;}
+    body{font-family:var(--font-body);font-size:var(--fs-body);line-height:var(--lh-body);color:var(--color-charcoal);background-color:var(--color-cream);overflow-x:hidden;}
+    img{max-width:100%;height:auto;display:block;}
+    ul,ol{list-style:none;}
+    button{font-family:inherit;cursor:pointer;border:none;background:none;}
+    h1,h2,h3,h4{font-family:var(--font-heading);font-weight:var(--fw-bold);line-height:var(--lh-heading);color:var(--color-espresso);}
+    h1{font-size:var(--fs-h1);}
+    h2{font-size:var(--fs-h2);margin-bottom:var(--space-5);}
+    h3{font-size:var(--fs-h3);margin-bottom:var(--space-4);}
+    h4{font-size:var(--fs-h4);margin-bottom:var(--space-3);}
+    p{margin-bottom:var(--space-4);}
+    a{color:inherit;text-decoration:none;transition:color var(--duration-fast) var(--ease-out);}
+    ::selection{background-color:var(--color-glow);color:var(--color-espresso);}
+
+    .container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding);}
+    .section{padding:var(--space-9) 0;position:relative;}
+    .section--compact{padding:var(--space-7) 0;}
+    .section--beige{background-color:var(--color-beige);}
+    .text-center{text-align:center;}
+
+    /* ── NAVBAR ── */
+    .navbar{position:fixed;top:0;left:0;width:100%;z-index:var(--z-nav);padding:var(--space-4) 0;transition:background-color var(--duration-normal) var(--ease-out),padding var(--duration-normal) var(--ease-out),box-shadow var(--duration-normal) var(--ease-out);}
+    .navbar.scrolled{background-color:rgba(250,245,238,0.97);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:var(--space-3) 0;box-shadow:var(--shadow-sm);}
+    .navbar__inner{display:flex;align-items:center;justify-content:space-between;max-width:var(--container-max);margin:0 auto;padding:0 var(--container-padding);}
+    .navbar__logo{font-family:var(--font-accent);font-size:clamp(1.3rem,3vw,1.7rem);color:var(--color-cream);text-shadow:0 1px 6px rgba(0,0,0,0.4);transition:color var(--duration-fast) var(--ease-out);}
+    .navbar.scrolled .navbar__logo{color:var(--color-espresso);text-shadow:none;}
+    .navbar__logo:hover{color:var(--color-cta-gold);}
+    .navbar__links{display:flex;align-items:center;gap:var(--space-5);}
+    .navbar__link{font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.08em;color:var(--color-cream);text-shadow:0 1px 4px rgba(0,0,0,0.5);padding:var(--space-2) var(--space-3);border-radius:var(--radius-full);background:rgba(255,255,255,0.12);backdrop-filter:blur(6px);transition:all var(--duration-fast) var(--ease-out);}
+    .navbar.scrolled .navbar__link{color:var(--color-espresso);text-shadow:none;background:transparent;}
+    .navbar__link:hover{background:rgba(255,255,255,0.25);color:var(--color-cream);}
+    .navbar.scrolled .navbar__link:hover{background:var(--color-beige);color:var(--color-cta-primary);}
+    .navbar__link--cta{background-color:var(--color-cta-primary)!important;color:var(--color-cream)!important;text-shadow:none!important;}
+    .navbar__link--cta:hover{background-color:#7A1C2A!important;transform:translateY(-1px);}
+    .navbar__toggle{display:none;flex-direction:column;gap:5px;width:28px;cursor:pointer;}
+    .navbar__toggle span{display:block;width:100%;height:2px;background-color:var(--color-cream);border-radius:2px;transition:all var(--duration-normal) var(--ease-out);}
+    .navbar.scrolled .navbar__toggle span{background-color:var(--color-espresso);}
+    .navbar__toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+    .navbar__toggle.active span:nth-child(2){opacity:0;}
+    .navbar__toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+    .navbar__mobile{display:none;position:fixed;top:0;left:0;width:100%;height:100vh;background-color:rgba(250,245,238,0.98);backdrop-filter:blur(20px);z-index:var(--z-nav);flex-direction:column;align-items:center;justify-content:center;gap:var(--space-6);}
+    .navbar__mobile.open{display:flex;}
+    .navbar__mobile .navbar__link{font-size:var(--fs-h3);text-transform:none;letter-spacing:0;background:transparent;color:var(--color-espresso);text-shadow:none;padding:var(--space-3) var(--space-6);}
+    .navbar__mobile .navbar__link--cta{background-color:var(--color-cta-primary)!important;color:var(--color-cream)!important;border-radius:var(--radius-full);}
+    @media(max-width:767px){
+      .navbar__links{display:none;}
+      .navbar__toggle{display:flex;}
+    }
+
+    /* ── HERO ── */
+    .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;justify-content:center;overflow:hidden;background-color:var(--color-espresso);}
+    .hero__bg{position:absolute;top:0;left:0;width:100%;height:110%;object-fit:cover;opacity:0.65;z-index:1;will-change:transform;}
+    .hero__overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(180deg,rgba(44,26,14,0.25) 0%,rgba(44,26,14,0.55) 50%,rgba(44,26,14,0.82) 100%);z-index:2;}
+    .hero__float{position:absolute;z-index:2;font-size:2rem;opacity:0.4;pointer-events:none;}
+    .hero__float--1{top:15%;left:8%;animation:float 6s ease-in-out infinite;}
+    .hero__float--2{top:25%;right:10%;animation:float-d 7s ease-in-out infinite;animation-delay:1s;}
+    .hero__float--3{bottom:22%;left:12%;animation:float 8s ease-in-out infinite;animation-delay:2s;}
+    .hero__float--4{bottom:32%;right:8%;animation:float-d 5.5s ease-in-out infinite;animation-delay:0.5s;}
+    .hero__float--5{top:58%;left:5%;animation:float 7s ease-in-out infinite;animation-delay:1.5s;}
+    .hero__content{position:relative;z-index:3;text-align:center;padding:var(--space-6) var(--space-5);max-width:780px;padding-top:120px;}
+    .hero__title{font-family:var(--font-heading);font-size:var(--fs-hero);color:var(--color-cream);line-height:1.1;margin-bottom:var(--space-4);}
+    .hero__title-line{display:block;}
+    .hero__title-line--sub{font-size:0.65em;opacity:0.88;margin-top:var(--space-2);}
+    .hero__subtitle{font-family:var(--font-body);font-size:var(--fs-hero-sub);color:var(--color-beige);margin-bottom:var(--space-6);opacity:0.9;line-height:1.5;}
+    .hero__trust{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-3);margin-bottom:var(--space-7);}
+    .hero__trust-btn{font-size:var(--fs-small);color:var(--color-cream);font-weight:var(--fw-semibold);display:inline-flex;align-items:center;gap:var(--space-2);background-color:rgba(255,255,255,0.13);border:1.5px solid rgba(255,255,255,0.25);padding:var(--space-2) var(--space-4);border-radius:var(--radius-full);backdrop-filter:blur(6px);cursor:pointer;transition:all var(--duration-normal) var(--ease-out);text-decoration:none;}
+    .hero__trust-btn:hover{background-color:rgba(255,255,255,0.25);border-color:rgba(255,255,255,0.5);transform:translateY(-2px);color:var(--color-cream);}
+    .hero__ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-4);}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);font-family:var(--font-body);font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.06em;padding:var(--space-4) var(--space-6);border-radius:var(--radius-full);cursor:pointer;border:2px solid transparent;transition:all var(--duration-normal) var(--ease-spring);text-decoration:none;white-space:nowrap;}
+    .btn--primary{background-color:var(--color-cta-primary);color:var(--color-cream);border-color:var(--color-cta-primary);}
+    .btn--primary:hover{background-color:#7A1C2A;border-color:#7A1C2A;color:var(--color-cream);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+    .btn--gold{background-color:var(--color-cta-gold);color:var(--color-espresso);border-color:var(--color-cta-gold);}
+    .btn--gold:hover{background-color:#D4A832;border-color:#D4A832;color:var(--color-espresso);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+    .btn--outline{background-color:transparent;color:var(--color-cream);border-color:rgba(255,255,255,0.6);}
+    .btn--outline:hover{background-color:rgba(255,255,255,0.15);border-color:var(--color-cream);color:var(--color-cream);transform:translateY(-2px);}
+    .btn--whatsapp{background-color:var(--color-whatsapp);color:#fff;border-color:var(--color-whatsapp);}
+    .btn--whatsapp:hover{background-color:var(--color-whatsapp-dark);border-color:var(--color-whatsapp-dark);color:#fff;transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,211,102,0.35);}
+    .btn--lg{font-size:var(--fs-body);padding:var(--space-5) var(--space-8);}
+    .btn--dark{background-color:var(--color-espresso);color:var(--color-cream);border-color:var(--color-espresso);}
+    .btn--dark:hover{background-color:#1a0f07;color:var(--color-cream);transform:translateY(-2px);box-shadow:var(--shadow-md);}
+    @media(max-width:767px){
+      .hero{padding-top:70px;}
+      .hero__content{padding-top:90px;}
+      .hero__ctas{flex-direction:column;align-items:center;}
+      .hero__float{font-size:1.4rem;opacity:0.25;}
+      .btn--lg{font-size:var(--fs-small);padding:var(--space-4) var(--space-6);}
+    }
+
+    /* ── BRAND PROMISE ── */
+    .brand-promise{background-color:var(--color-beige);}
+    .brand-promise__statement{font-family:var(--font-heading);font-size:var(--fs-h3);text-align:center;color:var(--color-espresso);max-width:680px;margin:0 auto var(--space-8);line-height:1.6;}
+    .brand-promise__statement .line{display:block;margin-bottom:var(--space-2);}
+    .brand-promise__statement em{font-family:var(--font-accent);font-style:normal;color:var(--color-cta-primary);}
+    .brand-promise__statement strong{color:var(--color-detox);}
+    .trust-badges{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-6);}
+    .trust-badge{display:flex;flex-direction:column;align-items:center;gap:var(--space-3);text-align:center;max-width:130px;text-decoration:none;cursor:pointer;transition:transform var(--duration-normal) var(--ease-spring);}
+    .trust-badge:hover{transform:translateY(-6px);}
+    .trust-badge__icon{width:56px;height:56px;border-radius:var(--radius-full);background-color:var(--color-cream);display:flex;align-items:center;justify-content:center;font-size:1.5rem;transition:background-color var(--duration-normal) var(--ease-out),box-shadow var(--duration-normal) var(--ease-out);}
+    .trust-badge:hover .trust-badge__icon{background-color:var(--color-glow-light);box-shadow:var(--shadow-md);}
+    .trust-badge__label{font-size:var(--fs-small);font-weight:var(--fw-semibold);color:var(--color-espresso);line-height:1.3;}
+
+    /* ── SECTION HEADER ── */
+    .section-header{text-align:center;margin-bottom:var(--space-8);}
+    .section-header__eyebrow{font-family:var(--font-accent);font-size:var(--fs-accent);color:var(--color-cta-primary);margin-bottom:var(--space-2);display:block;}
+    .section-header__title{font-size:var(--fs-h2);margin-bottom:var(--space-4);}
+    .section-header__subtitle{font-size:var(--fs-body-lg);color:var(--color-warm-gray);max-width:600px;margin:0 auto;}
+    .section-divider{width:60px;height:3px;background:linear-gradient(90deg,var(--color-glow),var(--color-detox),var(--color-retinol),var(--color-botox));border-radius:var(--radius-full);margin:0 auto var(--space-5);}
+
+    /* ── PRODUCT CARDS ── */
+    .products-showcase__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-5);}
+    .product-card{background-color:var(--color-cream);border-radius:var(--radius-lg);padding:var(--space-6);position:relative;overflow:hidden;transition:transform var(--duration-normal) var(--ease-spring),box-shadow var(--duration-normal) var(--ease-out);}
+    .product-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:5px;transition:height var(--duration-normal) var(--ease-out);}
+    .product-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lift);}
+    .product-card:hover::before{height:8px;}
+    .product-card--glow::before{background-color:var(--color-glow);}
+    .product-card--detox::before{background-color:var(--color-detox);}
+    .product-card--retinol::before{background-color:var(--color-retinol);}
+    .product-card--botox::before{background-color:var(--color-botox);}
+    .product-card--glow:hover{box-shadow:var(--shadow-lg),0 0 40px var(--color-glow-glow);}
+    .product-card--detox:hover{box-shadow:var(--shadow-lg),0 0 40px var(--color-detox-glow);}
+    .product-card--retinol:hover{box-shadow:var(--shadow-lg),0 0 40px var(--color-retinol-glow);}
+    .product-card--botox:hover{box-shadow:var(--shadow-lg),0 0 40px var(--color-botox-glow);}
+    .product-card__image{width:100%;height:180px;object-fit:cover;border-radius:var(--radius-md);margin-bottom:var(--space-4);}
+    .product-card__number{font-size:var(--fs-small);font-weight:var(--fw-bold);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:var(--space-2);display:block;}
+    .product-card--glow .product-card__number{color:var(--color-glow);}
+    .product-card--detox .product-card__number{color:var(--color-detox);}
+    .product-card--retinol .product-card__number{color:var(--color-retinol);}
+    .product-card--botox .product-card__number{color:var(--color-botox);}
+    .product-card__name{font-family:var(--font-heading);font-size:var(--fs-h4);color:var(--color-espresso);margin-bottom:var(--space-3);}
+    .product-card__ingredients{font-size:var(--fs-small);color:var(--color-warm-gray);margin-bottom:var(--space-4);font-style:italic;}
+    .product-card__benefits{display:flex;flex-direction:column;gap:var(--space-2);margin-bottom:var(--space-5);}
+    .product-card__benefit{display:flex;align-items:center;gap:var(--space-2);font-size:var(--fs-small);}
+    .product-card__btn{display:inline-flex;align-items:center;justify-content:center;width:100%;padding:var(--space-3) var(--space-4);border-radius:var(--radius-full);font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.06em;text-decoration:none;transition:all var(--duration-normal) var(--ease-spring);border:2px solid;}
+    .product-card--glow .product-card__btn{background-color:var(--color-glow);border-color:var(--color-glow);color:var(--color-espresso);}
+    .product-card--glow .product-card__btn:hover{background-color:#D4A832;border-color:#D4A832;transform:translateY(-2px);}
+    .product-card--detox .product-card__btn{background-color:var(--color-detox);border-color:var(--color-detox);color:#fff;}
+    .product-card--detox .product-card__btn:hover{background-color:#5a943a;border-color:#5a943a;transform:translateY(-2px);}
+    .product-card--retinol .product-card__btn{background-color:var(--color-retinol);border-color:var(--color-retinol);color:#fff;}
+    .product-card--retinol .product-card__btn:hover{background-color:#c97020;border-color:#c97020;transform:translateY(-2px);}
+    .product-card--botox .product-card__btn{background-color:var(--color-botox);border-color:var(--color-botox);color:#fff;}
+    .product-card--botox .product-card__btn:hover{background-color:#7A1C2A;border-color:#7A1C2A;transform:translateY(-2px);}
+    @media(max-width:1023px){.products-showcase__grid{grid-template-columns:repeat(2,1fr);}}
+    @media(max-width:599px){.products-showcase__grid{grid-template-columns:1fr;max-width:400px;margin:0 auto;}}
+
+    /* ── HOW IT WORKS ── */
+    .how-it-works{background-color:var(--color-beige);}
+    .steps{max-width:700px;margin:0 auto;display:flex;flex-direction:column;gap:var(--space-6);position:relative;}
+    .steps::before{content:'';position:absolute;left:28px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--color-glow),var(--color-detox),var(--color-retinol),var(--color-botox));border-radius:var(--radius-full);}
+    .step{display:flex;align-items:flex-start;gap:var(--space-5);position:relative;}
+    .step__number{width:56px;height:56px;min-width:56px;border-radius:var(--radius-full);background-color:var(--color-cream);display:flex;align-items:center;justify-content:center;font-size:1.4rem;z-index:2;box-shadow:var(--shadow-sm);}
+    .step__content{flex:1;padding-top:var(--space-3);}
+    .step__title{font-family:var(--font-heading);font-size:var(--fs-h4);color:var(--color-espresso);margin-bottom:var(--space-2);}
+    .step__text{font-size:var(--fs-body);color:var(--color-charcoal);margin-bottom:0;}
+    .colour-order{display:flex;align-items:center;gap:var(--space-3);margin-top:var(--space-4);flex-wrap:wrap;}
+    .colour-order__dot{width:36px;height:36px;border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:var(--fw-bold);color:#fff;box-shadow:var(--shadow-sm);}
+    .colour-order__arrow{color:var(--color-warm-gray);font-size:1.2rem;}
+    @media(max-width:599px){
+      .steps::before{left:20px;}
+      .step__number{width:40px;height:40px;min-width:40px;font-size:1.1rem;}
+    }
+
+    /* ── TESTIMONIALS ── */
+    .testimonials__scroll{display:flex;gap:var(--space-4);overflow-x:auto;padding:var(--space-4) var(--space-2) var(--space-6);scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;cursor:grab;user-select:none;}
+    .testimonials__scroll:active,.testimonials__scroll.is-dragging{cursor:grabbing;}
+    .testimonials__scroll::-webkit-scrollbar{display:none;}
+    /* Mobile first: card nearly full width on small screens */
+    .testimonial-card{background-color:var(--color-beige);border-radius:var(--radius-lg);padding:var(--space-5);position:relative;min-width:calc(85vw - 2rem);max-width:320px;flex-shrink:0;scroll-snap-align:start;box-shadow:var(--shadow-sm);transition:transform var(--duration-normal) var(--ease-spring),box-shadow var(--duration-normal);}
+    @media(min-width:480px){.testimonial-card{min-width:300px;max-width:340px;padding:var(--space-6);}}
+    .testimonial-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
+    .testimonial-card__stars{font-size:0.85rem;margin-bottom:var(--space-2);letter-spacing:1px;}
+    .testimonial-card__quote-mark{font-family:var(--font-accent);font-size:3rem;color:var(--color-cta-primary);line-height:1;margin-bottom:var(--space-2);opacity:0.4;}
+    .testimonial-card__text{font-size:var(--fs-body);font-style:italic;line-height:1.7;color:var(--color-espresso);margin-bottom:var(--space-5);}
+    .testimonial-card__author{display:flex;align-items:center;gap:var(--space-3);}
+    .testimonial-card__avatar{width:48px;height:48px;border-radius:var(--radius-full);object-fit:cover;border:2px solid var(--color-cream);}
+    .testimonial-card__avatar-placeholder{width:44px;height:44px;min-width:44px;border-radius:var(--radius-full);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.2rem;font-weight:var(--fw-bold);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,0.15);}
+    .testimonial-card__name{font-weight:var(--fw-semibold);font-size:var(--fs-small);color:var(--color-espresso);}
+    .testimonial-card__label{font-size:0.75rem;color:var(--color-warm-gray);}
+    /* Scroll hint dots */
+    .testimonials__hint{text-align:center;font-size:var(--fs-small);color:var(--color-warm-gray);margin-top:var(--space-4);opacity:0.6;letter-spacing:0.05em;}
+
+
+    /* ── STATS ── */
+    .stats{display:flex;justify-content:center;gap:var(--space-8);flex-wrap:wrap;}
+    .stat{text-align:center;}
+    .stat__number{font-family:var(--font-heading);font-size:var(--fs-h1);color:var(--color-espresso);line-height:1;margin-bottom:var(--space-2);}
+    .stat__label{font-size:var(--fs-small);color:var(--color-warm-gray);text-transform:uppercase;letter-spacing:0.08em;}
+
+    /* ── TRIAL CTA ── */
+    .trial-cta{position:relative;min-height:520px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+    .trial-cta__bg{position:absolute;top:0;left:0;width:100%;height:120%;object-fit:cover;z-index:1;will-change:transform;}
+    .trial-cta__overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,rgba(44,26,14,0.78) 0%,rgba(44,26,14,0.6) 100%);z-index:2;}
+    .trial-cta__content{position:relative;z-index:3;text-align:center;padding:var(--space-8) var(--space-6);max-width:620px;}
+    .trial-cta__eyebrow{font-family:var(--font-accent);font-size:var(--fs-accent);color:var(--color-glow);margin-bottom:var(--space-3);display:block;}
+    .trial-cta__title{font-family:var(--font-heading);font-size:var(--fs-h1);color:var(--color-cream);margin-bottom:var(--space-5);line-height:1.2;}
+    .trial-cta__lines{margin-bottom:var(--space-6);}
+    .trial-cta__line{display:block;font-size:var(--fs-body-lg);color:var(--color-beige);margin-bottom:var(--space-2);opacity:0.9;}
+    .trial-cta__actions{display:flex;flex-direction:column;align-items:center;gap:var(--space-4);}
+    @media(max-width:767px){.trial-cta__actions{gap:var(--space-3);}}
+
+
+
+    /* ── FAQ ── */
+    .faq-list{max-width:700px;margin:0 auto;}
+    .faq-item{border-bottom:1px solid rgba(44,26,14,0.1);}
+    .faq-item:first-child{border-top:1px solid rgba(44,26,14,0.1);}
+    .faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;padding:var(--space-5) 0;font-family:var(--font-heading);font-size:var(--fs-h4);font-weight:var(--fw-semibold);color:var(--color-espresso);text-align:left;cursor:pointer;transition:color var(--duration-fast) var(--ease-out);background:none;border:none;}
+    .faq-question:hover{color:var(--color-cta-primary);}
+    .faq-icon{font-size:1.4rem;transition:transform var(--duration-normal) var(--ease-out);flex-shrink:0;margin-left:var(--space-4);}
+    .faq-item.active .faq-icon{transform:rotate(45deg);}
+    .faq-answer{max-height:0;overflow:hidden;transition:max-height var(--duration-slow) var(--ease-in-out),padding-bottom var(--duration-normal) var(--ease-out);}
+    .faq-item.active .faq-answer{max-height:300px;padding-bottom:var(--space-5);}
+    .faq-answer__text{font-size:var(--fs-body);color:var(--color-charcoal);line-height:1.7;padding-right:var(--space-7);}
+    @media(max-width:767px){.faq-answer__text{padding-right:0;}}
+
+    /* ── FOOTER ── */
+    .footer{background-color:var(--color-espresso);color:var(--color-beige);padding:var(--space-9) 0 var(--space-6);}
+    .footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--space-7);margin-bottom:var(--space-7);}
+    .footer__logo{font-family:var(--font-accent);font-size:1.8rem;color:var(--color-cream);margin-bottom:var(--space-3);display:block;}
+    .footer__tagline{font-size:var(--fs-small);color:var(--color-warm-gray);line-height:1.6;margin-bottom:var(--space-4);}
+    .footer__heading{font-family:var(--font-body);font-size:var(--fs-small);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.1em;color:var(--color-cream);margin-bottom:var(--space-4);}
+    .footer__link{display:block;font-size:var(--fs-small);color:var(--color-warm-gray);margin-bottom:var(--space-3);transition:color var(--duration-fast) var(--ease-out),transform var(--duration-fast) var(--ease-out);cursor:pointer;background:none;border:none;text-align:left;text-decoration:none;font-family:inherit;}
+    .footer__link:hover{color:var(--color-glow);transform:translateX(4px);}
+    .footer__social{display:flex;gap:var(--space-3);margin-top:var(--space-4);}
+    .footer__social-link{width:40px;height:40px;border-radius:var(--radius-full);background-color:rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--color-cream);transition:background-color var(--duration-fast) var(--ease-out),transform var(--duration-fast) var(--ease-spring);text-decoration:none;}
+    .footer__social-link:hover{background-color:var(--color-cta-primary);color:var(--color-cream);transform:translateY(-3px);}
+    .footer__bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:var(--space-5);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--space-4);}
+    .footer__bottom-text{font-size:0.8rem;color:var(--color-warm-gray);}
+    .footer__ssm{font-size:0.75rem;color:var(--color-warm-gray);opacity:0.7;}
+    @media(max-width:767px){
+      .footer__grid{grid-template-columns:1fr 1fr;gap:var(--space-6);}
+      .footer__brand{grid-column:1/-1;}
+      .footer__bottom{flex-direction:column;text-align:center;}
+    }
+
+    /* ── WHATSAPP FLOAT ── */
+    .whatsapp-float{position:fixed;bottom:22px;right:22px;z-index:var(--z-whatsapp);width:54px;height:54px;border-radius:var(--radius-full);background-color:var(--color-whatsapp);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;text-decoration:none;box-shadow:0 4px 16px rgba(37,211,102,0.4);opacity:0.55;transition:opacity var(--duration-normal) var(--ease-out),transform var(--duration-fast) var(--ease-spring),box-shadow var(--duration-fast) var(--ease-out);}
+    .whatsapp-float:hover{opacity:1;transform:scale(1.1);color:#fff;box-shadow:0 6px 24px rgba(37,211,102,0.55);}
+    .whatsapp-float__tooltip{position:absolute;right:66px;background-color:var(--color-espresso);color:var(--color-cream);font-size:0.78rem;font-weight:var(--fw-medium);padding:var(--space-2) var(--space-4);border-radius:var(--radius-md);white-space:nowrap;opacity:0;transform:translateX(10px);transition:opacity var(--duration-fast) var(--ease-out),transform var(--duration-fast) var(--ease-out);pointer-events:none;}
+    .whatsapp-float:hover .whatsapp-float__tooltip{opacity:1;transform:translateX(0);}
+    @media(max-width:767px){
+      .whatsapp-float{width:46px;height:46px;bottom:16px;right:16px;font-size:1.3rem;opacity:0.5;}
+      .whatsapp-float__tooltip{display:none;}
+    }
+
+    /* ── ANIMATIONS ── */
+    @keyframes float{0%,100%{transform:translateY(0px) rotate(0deg);}33%{transform:translateY(-12px) rotate(2deg);}66%{transform:translateY(-6px) rotate(-1deg);}}
+    @keyframes float-d{0%,100%{transform:translateY(0px) rotate(0deg);}33%{transform:translateY(-8px) rotate(-2deg);}66%{transform:translateY(-16px) rotate(1deg);}}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(28px);}to{opacity:1;transform:translateY(0);}}
+    @keyframes pulse-subtle{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(37,211,102,0.4);}50%{transform:scale(1.03);box-shadow:0 0 0 12px rgba(37,211,102,0);}}
+    @keyframes countUp{from{opacity:0;}to{opacity:1;}}
+
+    .reveal{opacity:0;transform:translateY(30px);}
+    .reveal-left{opacity:0;transform:translateX(-40px);}
+    .reveal-right{opacity:0;transform:translateX(40px);}
+  </style>
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">what'a shot!</a>
+      <div class="navbar__links">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="our-shots.html" class="navbar__link">Our Shots</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+        <a href="our-shots.html" class="navbar__link navbar__link--cta">Order Now</a>
+      </div>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar__mobile" id="mobile-nav">
+      <a href="index.html" class="navbar__link">Home</a>
+      <a href="our-shots.html" class="navbar__link">Our Shots</a>
+      <a href="about.html" class="navbar__link">About Us</a>
+      <a href="our-shots.html" class="navbar__link navbar__link--cta">Order Now</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="home">
+    <img src="hero_flatlay.png" alt="What'a Shot cold-pressed wellness shots" class="hero__bg" id="hero-bg" loading="eager">
+    <div class="hero__overlay"></div>
+    <span class="hero__float hero__float--1">🍍</span>
+    <span class="hero__float hero__float--2">🫚</span>
+    <span class="hero__float hero__float--3">🍊</span>
+    <span class="hero__float hero__float--4">🥬</span>
+    <span class="hero__float hero__float--5">🍎</span>
+    <div class="hero__content">
+      <h1 class="hero__title">
+        <span class="hero__title-line">Health is Wealth.</span>
+        <span class="hero__title-line hero__title-line--sub">Wellness Shot is the Best.</span>
+      </h1>
+      <p class="hero__subtitle">Cold-pressed. All natural. Real results.</p>
+      <div class="hero__trust">
+        <a href="natural.html#natural" class="hero__trust-btn">🌿 100% Natural</a>
+        <a href="natural.html#no-sugar" class="hero__trust-btn">🚫 No Added Sugar</a>
+        <a href="natural.html#cold-pressed" class="hero__trust-btn">❄️ Cold-Pressed</a>
+        <a href="made-with-love.html" class="hero__trust-btn">💚 Made with Love</a>
+      </div>
+      <div class="hero__ctas">
+        <a href="trial.html" class="btn btn--gold btn--lg">Shop the Trial Pack — RM49</a>
+        <a href="our-shots.html" class="btn btn--outline btn--lg">See Our Shots</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ BRAND PROMISE ═══════════════ -->
+  <section class="section section--compact brand-promise" id="promise">
+    <div class="container">
+      <p class="brand-promise__statement reveal">
+        <span class="line">Not a supplement. Not a pill.</span>
+        <span class="line">Just <em>real fruits,</em></span>
+        <span class="line">cold pressed into <strong>50 ML of daily goodness.</strong></span>
+      </p>
+      <div class="trust-badges">
+        <a href="natural.html#natural" class="trust-badge reveal">
+          <div class="trust-badge__icon">🌿</div>
+          <span class="trust-badge__label">100% Natural Ingredients</span>
+        </a>
+        <a href="natural.html#no-sugar" class="trust-badge reveal">
+          <div class="trust-badge__icon">🚫</div>
+          <span class="trust-badge__label">No Added Sugar</span>
+        </a>
+        <a href="natural.html#cold-pressed" class="trust-badge reveal">
+          <div class="trust-badge__icon">❄️</div>
+          <span class="trust-badge__label">Cold-Pressed Fresh</span>
+        </a>
+        <a href="made-with-love.html" class="trust-badge reveal">
+          <div class="trust-badge__icon">💚</div>
+          <span class="trust-badge__label">Made with Love</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PRODUCT SHOWCASE ═══════════════ -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__eyebrow">what'a shot!</span>
+        <div class="section-divider"></div>
+        <h2 class="section-header__title reveal">Meet Your New Daily Ritual</h2>
+        <p class="section-header__subtitle reveal">4 cold-pressed shots, crafted to work together.</p>
+      </div>
+      <div class="products-showcase__grid">
+        <div class="product-card product-card--glow reveal">
+          <img src="glow_shot.png" alt="Glow Shot" class="product-card__image" loading="lazy">
+          <span class="product-card__number">Shot #1</span>
+          <h3 class="product-card__name">Glow Shot</h3>
+          <p class="product-card__ingredients">Ginger · Pineapple · Turmeric · Pepper</p>
+          <div class="product-card__benefits">
+            <span class="product-card__benefit">✨ Boosts skin glow</span>
+            <span class="product-card__benefit">🔥 Anti-inflammatory</span>
+            <span class="product-card__benefit">🛡️ Supports immunity</span>
+          </div>
+          <a href="our-shots.html#glow" class="product-card__btn">View Shot →</a>
+        </div>
+        <div class="product-card product-card--detox reveal">
+          <img src="detox_shot.png" alt="Detox It Shot" class="product-card__image" loading="lazy">
+          <span class="product-card__number">Shot #2</span>
+          <h3 class="product-card__name">Detox It Shot</h3>
+          <p class="product-card__ingredients">Celery · Cucumber · Ginger · Green Apple</p>
+          <div class="product-card__benefits">
+            <span class="product-card__benefit">💧 Flushes out toxins</span>
+            <span class="product-card__benefit">💦 Hydrates deeply</span>
+            <span class="product-card__benefit">🫧 Reduces bloating</span>
+          </div>
+          <a href="our-shots.html#detox" class="product-card__btn">View Shot →</a>
+        </div>
+        <div class="product-card product-card--retinol reveal">
+          <img src="retinol_shot.png" alt="Retinol Shot" class="product-card__image" loading="lazy">
+          <span class="product-card__number">Shot #3</span>
+          <h3 class="product-card__name">Retinol Shot</h3>
+          <p class="product-card__ingredients">Carrot · Orange · Mint · Ginger</p>
+          <div class="product-card__benefits">
+            <span class="product-card__benefit">🧴 Promotes clear skin</span>
+            <span class="product-card__benefit">🥕 Rich in Vitamin A</span>
+            <span class="product-card__benefit">🌊 Refreshes & hydrates</span>
+          </div>
+          <a href="our-shots.html#retinol" class="product-card__btn">View Shot →</a>
+        </div>
+        <div class="product-card product-card--botox reveal">
+          <img src="botox_shot.png" alt="Natural Botox Shot" class="product-card__image" loading="lazy">
+          <span class="product-card__number">Shot #4</span>
+          <h3 class="product-card__name">Natural Botox Shot</h3>
+          <p class="product-card__ingredients">Beetroot · Carrot · Apple</p>
+          <div class="product-card__benefits">
+            <span class="product-card__benefit">🧬 Supports collagen</span>
+            <span class="product-card__benefit">🪞 Improves elasticity</span>
+            <span class="product-card__benefit">❤️ Boosts blood flow</span>
+          </div>
+          <a href="our-shots.html#botox" class="product-card__btn">View Shot →</a>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:var(--space-7);">
+        <a href="our-shots.html" class="btn btn--primary btn--lg">See All Shots & Buy Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ HOW IT WORKS ═══════════════ -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__eyebrow">the routine</span>
+        <div class="section-divider"></div>
+        <h2 class="section-header__title reveal">How It Works</h2>
+        <p class="section-header__subtitle reveal">Simple, effective, and only takes 30 seconds.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step__number">🧊</div>
+          <div class="step__content">
+            <h3 class="step__title">Store It Cold</h3>
+            <p class="step__text">Keep your shots in the fridge, away from heat and light. Fresh = powerful.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step__number">🫧</div>
+          <div class="step__content">
+            <h3 class="step__title">Shake Well</h3>
+            <p class="step__text">Give it a good shake before drinking. Natural ingredients settle — that's how you know it's real.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step__number">⏰</div>
+          <div class="step__content">
+            <h3 class="step__title">Drink on Empty Stomach</h3>
+            <p class="step__text">Best taken in the morning before breakfast. Let your body absorb all that goodness first.</p>
+          </div>
+        </div>
+        <div class="step reveal">
+          <div class="step__number">🎨</div>
+          <div class="step__content">
+            <h3 class="step__title">Follow the Colour Order</h3>
+            <p class="step__text">Go from lightest to darkest for the best results.</p>
+            <div class="colour-order">
+              <div class="colour-order__dot" style="background-color:var(--color-glow);">1</div>
+              <span class="colour-order__arrow">→</span>
+              <div class="colour-order__dot" style="background-color:var(--color-detox);">2</div>
+              <span class="colour-order__arrow">→</span>
+              <div class="colour-order__dot" style="background-color:var(--color-retinol);">3</div>
+              <span class="colour-order__arrow">→</span>
+              <div class="colour-order__dot" style="background-color:var(--color-botox);">4</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__eyebrow">#drinkyourskincare</span>
+        <div class="section-divider"></div>
+        <h2 class="section-header__title reveal">Real People. Real Results.</h2>
+        <p class="section-header__subtitle reveal">Don't just take our word for it. Hear from our community.</p>
+      </div>
+      <div class="testimonials__scroll">
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-card__quote-mark">"</div>
+          <p class="testimonial-card__text">Seriously la, kulit I dah start glow lepas seminggu je. My officemates tanya I pakai skincare baru ke. I cakap bukan, I minum je! Memang highly recommended.</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar-placeholder" style="background:linear-gradient(135deg,#F5C842,#F28B30);">A</div>
+            <div>
+              <div class="testimonial-card__name">Aina R.</div>
+              <div class="testimonial-card__label">7-Day Trial Completer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-card__quote-mark">"</div>
+          <p class="testimonial-card__text">I feel less tired. My stamina improved. I feel free and better. Toxic free body. This is the real deal and I am not stopping anytime soon!</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar-placeholder" style="background:linear-gradient(135deg,#6DB33F,#3A8A20);">S</div>
+            <div>
+              <div class="testimonial-card__name">Sarah K.</div>
+              <div class="testimonial-card__label">Repeat Customer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-card__quote-mark">"</div>
+          <p class="testimonial-card__text">Baru 3 hari ambik ni, badan rasa lebih ringan dan bertenaga. Dah start long run dengan daily booster ni. Lepas ni confirm subscribe tiap bulan!</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar-placeholder" style="background:linear-gradient(135deg,#9B2335,#D4707F);">F</div>
+            <div>
+              <div class="testimonial-card__name">Farah</div>
+              <div class="testimonial-card__label">Active Lifestyle</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-card__quote-mark">"</div>
+          <p class="testimonial-card__text">At first I was skeptical tau. Macam "shots je ke?". But after day 4, I noticed my bloating gone. My digestion betul betul improved. Now I minum every morning tanpa fail.</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar-placeholder" style="background:linear-gradient(135deg,#F28B30,#C9630A);">N</div>
+            <div>
+              <div class="testimonial-card__name">Nurul H.</div>
+              <div class="testimonial-card__label">First Time Buyer</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-card__quote-mark">"</div>
+          <p class="testimonial-card__text">I love that it is genuinely cold pressed with no funny additives. As someone who reads every label I can say this is the cleanest wellness shot I have found in Malaysia. Worth every ringgit.</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar-placeholder" style="background:linear-gradient(135deg,#1B6CA8,#87CEEB);">P</div>
+            <div>
+              <div class="testimonial-card__name">Priya M.</div>
+              <div class="testimonial-card__label">Wellness Enthusiast</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-card__quote-mark">"</div>
+          <p class="testimonial-card__text">Weh serious tak tipu, muka I dah nampak lagi cerah. Kawan I tanya I pakai foundation ke tak. I gelak je. Ni semua kredit Natural Botox Shot tu. Gila power!</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar-placeholder" style="background:linear-gradient(135deg,#6DB33F,#F5C842);">Z</div>
+            <div>
+              <div class="testimonial-card__name">Zara A.</div>
+              <div class="testimonial-card__label">Natural Botox Fan</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">⭐⭐⭐⭐⭐</div>
+          <div class="testimonial-card__quote-mark">"</div>
+          <p class="testimonial-card__text">Ordered for my mum who is skeptical about health drinks. After 1 week she called me herself and asked me to order more. When mum approves you know it is legit lah. Thank you What'a Shot!</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar-placeholder" style="background:linear-gradient(135deg,#9B2335,#F28B30);">L</div>
+            <div>
+              <div class="testimonial-card__name">Lina C.</div>
+              <div class="testimonial-card__label">Ordered for Family</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <p class="testimonials__hint">Swipe or drag to see more reviews</p>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════ TRIAL CTA ═══════════════ -->
+  <section class="trial-cta" id="trial">
+    <img src="tropical_bg.png" alt="Trial Pack background" class="trial-cta__bg" id="trial-bg" loading="lazy">
+    <div class="trial-cta__overlay"></div>
+    <div class="trial-cta__content">
+      <span class="trial-cta__eyebrow">Try Before You Commit</span>
+      <h2 class="trial-cta__title">7 Days. 7 Shots. RM49.</h2>
+      <div class="trial-cta__lines">
+        <span class="trial-cta__line">7 shots, RM49, all flavours included.</span>
+        <span class="trial-cta__line">One shot per day.</span>
+        <span class="trial-cta__line">Wellness journey starts here.</span>
+      </div>
+      <div class="trial-cta__actions">
+        <a href="trial.html" class="btn btn--gold btn--lg">Join Trial</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ STATS ═══════════════ -->
+  <section class="section section--compact section--beige">
+    <div class="container">
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__number" data-target="315" data-suffix="+">0</div>
+          <div class="stat__label">Happy Customers</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number" data-target="4" data-suffix="">0</div>
+          <div class="stat__label">Natural Shots</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number" data-target="0" data-suffix="">0</div>
+          <div class="stat__label">Added Sugar</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number" data-target="100" data-suffix="%">0</div>
+          <div class="stat__label">Natural Ingredients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ═══════════════ FAQ ═══════════════ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-header__eyebrow">got questions?</span>
+        <div class="section-divider"></div>
+        <h2 class="section-header__title reveal">Frequently Asked</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" id="faq-q1" aria-expanded="false">
+            What's inside each shot?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a1" role="region">
+            <p class="faq-answer__text">Each shot is made from 100% whole fruits and vegetables — cold-pressed fresh. No water, no sugar, no preservatives. Just pure plant power in 50ml.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" id="faq-q2" aria-expanded="false">
+            How do I take the shots?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a2" role="region">
+            <p class="faq-answer__text">Shake well, drink on an empty stomach in the morning — best before breakfast. Follow the colour order: Glow → Detox → Retinol → Natural Botox.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" id="faq-q3" aria-expanded="false">
+            Is What'a Shot! registered?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a3" role="region">
+            <p class="faq-answer__text">Yes! What'a Shot! is SSM registered in Malaysia. We're a proud local brand committed to quality and transparency.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" id="faq-q4" aria-expanded="false">
+            How long does a Trial Pack last?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a4" role="region">
+            <p class="faq-answer__text">The Trial Pack contains 7 shots — one per day for a full week. All 4 flavours are included so you can experience the full wellness ritual.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" id="faq-q5" aria-expanded="false">
+            How do I order?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer" id="faq-a5" role="region">
+            <p class="faq-answer__text">All orders are placed through WhatsApp for a personal, fast experience. Just click any "Order Now" button and we'll guide you through!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">what'a shot!</span>
+          <p class="footer__tagline">Health is Wealth. Wellness Shot is the Best.<br>Cold-pressed, 100% natural, made with love in Malaysia.</p>
+          <div class="footer__social">
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">📸</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener" class="footer__social-link" aria-label="TikTok">🎵</a>
+            <a href="https://wa.me/601121836240" target="_blank" rel="noopener" class="footer__social-link" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Navigate</p>
+          <a href="index.html" class="footer__link" onclick="scrollToTop(event,'index.html','home')">Home</a>
+          <a href="our-shots.html" class="footer__link">Our Shots</a>
+          <a href="trial.html" class="footer__link">Trial Pack</a>
+          <a href="about.html" class="footer__link">About Us</a>
+          <a href="index.html#faq" class="footer__link" onclick="reloadTo(event,'index.html','faq')">FAQ</a>
+        </div>
+        <div>
+          <p class="footer__heading">Order</p>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Glow%20Shot%20from%20What%27a%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Glow Shot</a>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Detox%20Shot%20from%20What%27a%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Detox It Shot</a>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Retinol%20Shot%20from%20What%27a%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Retinol Shot</a>
+          <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20order%20the%20Natural%20Botox%20Shot%20from%20What%27a%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="footer__link">Natural Botox Shot</a>
+          <a href="trial.html" class="footer__link">Trial Pack — RM49</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__bottom-text">© 2025 What'a Shot! All rights reserved.</p>
+        <p class="footer__ssm">SSM Registered · Made in Malaysia 🇲🇾</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════ WHATSAPP FLOAT ═══════════════ -->
+  <a href="https://wa.me/601121836240?text=Hi!%20I%27d%20like%20to%20know%20more%20about%20What%27a%20Shot!%20%F0%9F%8D%8A" target="_blank" rel="noopener" class="whatsapp-float" id="wa-float" aria-label="Chat on WhatsApp">
+    💬
+    <span class="whatsapp-float__tooltip">Order on WhatsApp</span>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script>
+    // ── Navbar scroll ──
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // ── Mobile nav toggle ──
+    const toggle = document.getElementById('nav-toggle');
+    const mobileNav = document.getElementById('mobile-nav');
+    toggle.addEventListener('click', () => {
+      toggle.classList.toggle('active');
+      mobileNav.classList.toggle('open');
+      document.body.style.overflow = mobileNav.classList.contains('open') ? 'hidden' : '';
+    });
+    mobileNav.querySelectorAll('.navbar__link').forEach(l => {
+      l.addEventListener('click', () => {
+        toggle.classList.remove('active');
+        mobileNav.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // ── Footer reload-to-section ──
+    function reloadTo(e, page, section) {
+      e.preventDefault();
+      window.location.href = page + '?scroll=' + section + '#' + section;
+    }
+    function scrollToTop(e, page, section) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    // On page load, check if we need to scroll to a section
+    (function() {
+      const params = new URLSearchParams(window.location.search);
+      const target = params.get('scroll');
+      if (target) {
+        setTimeout(() => {
+          const el = document.getElementById(target);
+          if (el) el.scrollIntoView({ behavior: 'smooth' });
+        }, 300);
+      }
+    })();
+
+    // ── FAQ accordion ──
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isActive = item.classList.contains('active');
+        document.querySelectorAll('.faq-item.active').forEach(i => i.classList.remove('active'));
+        if (!isActive) item.classList.add('active');
+      });
+    });
+
+    // ── GSAP Animations ──
+    gsap.registerPlugin(ScrollTrigger);
+
+    // Hero parallax
+    gsap.to('#hero-bg', {
+      yPercent: 20,
+      ease: 'none',
+      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
+    });
+
+    // Trial section parallax
+    gsap.to('#trial-bg', {
+      yPercent: 20,
+      ease: 'none',
+      scrollTrigger: { trigger: '.trial-cta', start: 'top bottom', end: 'bottom top', scrub: true }
+    });
+
+    // Reveal animations
+    gsap.utils.toArray('.reveal').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, y: 32 },
+        { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        }
+      );
+    });
+    gsap.utils.toArray('.reveal-left').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, x: -40 },
+        { opacity: 1, x: 0, duration: 0.9, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        }
+      );
+    });
+    gsap.utils.toArray('.reveal-right').forEach(el => {
+      gsap.fromTo(el,
+        { opacity: 0, x: 40 },
+        { opacity: 1, x: 0, duration: 0.9, ease: 'power2.out',
+          scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        }
+      );
+    });
+
+    // Count-up numbers
+    gsap.utils.toArray('.stat__number').forEach(el => {
+      const target = parseInt(el.dataset.target);
+      const suffix = el.dataset.suffix || '';
+      ScrollTrigger.create({
+        trigger: el,
+        start: 'top 90%',
+        once: true,
+        onEnter: () => {
+          gsap.to({ val: 0 }, {
+            val: target,
+            duration: 1.8,
+            ease: 'power2.out',
+            onUpdate: function() { el.textContent = Math.round(this.targets()[0].val) + suffix; }
+          });
+        }
+      });
+    });
+
+    // ── Testimonials drag-to-scroll (desktop) ──
+    const slider = document.querySelector('.testimonials__scroll');
+    if (slider) {
+      let isDown = false;
+      let startX;
+      let scrollLeft;
+      slider.addEventListener('mousedown', e => {
+        isDown = true;
+        slider.classList.add('is-dragging');
+        startX = e.pageX - slider.offsetLeft;
+        scrollLeft = slider.scrollLeft;
+      });
+      slider.addEventListener('mouseleave', () => { isDown = false; slider.classList.remove('is-dragging'); });
+      slider.addEventListener('mouseup', () => { isDown = false; slider.classList.remove('is-dragging'); });
+      slider.addEventListener('mousemove', e => {
+        if (!isDown) return;
+        e.preventDefault();
+        const x = e.pageX - slider.offsetLeft;
+        const walk = (x - startX) * 1.4;
+        slider.scrollLeft = scrollLeft - walk;
+      });
+    }
+  </script>
+</body>
+</html>
